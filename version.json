@@ -1,6 +1,6 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "apkUrl": "https://github.com/bk5344534/churchfinance/releases/download/v1.1/app-release.apk",
-  "releaseNotes": "안정성 개선 및 화면 오류 수정"
+  "apkUrl": "https://github.com/bk5344534/churchfinance/releases/download/v1.1/ChurchFinance.apk",
+  "releaseNotes": "앱 내 자동업데이트 제거"
 }
